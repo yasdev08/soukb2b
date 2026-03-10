@@ -67,7 +67,7 @@ soukb2b/
 ### 2. Clone and install
 
 ```bash
-git clone <your-repo>
+git clone https://github.com/yasdev08/soukb2b
 cd soukb2b
 npm install
 ```
@@ -139,4 +139,4 @@ Integrate payments manually at first:
 
 ---
 
-Built for 🇩🇿 Algeria. Questions? Contact: [your email]
+Built for 🇩🇿 Algeria. Questions? Contact: yasser.mecherrem29@gmail.com
